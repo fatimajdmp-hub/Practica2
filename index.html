@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica2</title>
+</head>
+
+<body>
+    <header>
+        <h1>Feria de Tecnología Web 2025</h1>
+        <nav>
+            <ul>
+                <li><a href="#Ponencias">Ponencias</a></li>
+                <li><a href="#Programa">Programa</a></li>
+                <li><a href="#Inscripción">Inscripción</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="Ponencias">
+            <article>
+                <h2>Ponencias destacadas</h2>
+                <h3>Desarrollo web moderno con HTML5</h3>
+                <img width="150" src="C:\Users\Fátima07\Desktop\1 DAM\Lenguaje de marcas\Practica2\html.png"
+                    alt="Imagen Ponencias">
+                <p>En esta potencia se explican las bases de HTML5 y las etiquetas semánticas que facilitan la
+                    accesibilidad y el posicionamiento web.</p>
+                <strong>Horario: 10:00 - 11:00 / Ponente: Ana Pérez</strong>
+            </article>
+        </section>
+
+        <section id="Programa">
+            <article>
+                <h2>CSS y diseño responsivo para todos los dispositivos</h2>
+                <img width="200" src="C:\Users\Fátima07\Desktop\1 DAM\Lenguaje de marcas\Practica2\css.png"
+                    alt="Imagen Programa">
+                <p>Aprende a crear interfaces adaptables a móviles, tablets y ordenadores utilizando técnicas modernas
+                    de diseño responsivo.</p>
+                <strong>Horario: 11:30 - 12:30 / Ponente: Carlos López</strong>
+            </article>
+        </section>
+
+        <section id="Inscripción">
+            <article>
+                <h2>Introducción a JavaScript para la web</h2>
+                <img width="200" src="C:\Users\Fátima07\Desktop\1 DAM\Lenguaje de marcas\Practica2\javascript.png"
+                    alt="Imagen Inscripción">
+                <p>Una introducción práctica a JavaScript enfocada en la interacción con el DOM y la mejora de la
+                    experiencia de usuario. </p>
+                <strong>Horario: 13:00 - 14:00 / Ponente: Laura García</strong>
+            </article>
+        </section>
+
+        <section id="Programa">
+            <h2>Programa del evento</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Horario</th>
+                        <th>Ponencia</th>
+                        <th>Ponente</th>
+                        <th>Sala</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>09:30 - 10:00</td>
+                        <td>Bienvenida e introducción</td>
+                        <td>Equipo organizador</td>
+                        <td>Auditorio principal</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>10:00 - 11:00</td>
+                        <td>Desarrollo web moderno con HTML5</td>
+                        <td>Ana López</td>
+                        <td>Sala 1</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>11:30 - 12:30</td>
+                        <td>CSS y diseño responsivo</td>
+                        <td>Carlos López</td>
+                        <td>Sala 2</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>13:00 - 14:00</td>
+                        <td>Introducción a JavaScript</td>
+                        <td>Laura García</td>
+                        <td>Sala 3</td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>16:00 - 17:00</td>
+                        <td>Aplicaciones web progresivas (PWA)</td>
+                        <td>Marcos Díaz</td>
+                        <td>Sala 1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="Formulario">
+            <h2>Formulario de inscripción</h2>
+            <form action="/procesar.php" method="post"></form>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre"><br>
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="email" name="Correo"><br>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="tel" name="Telefono"><br>
+            <label for="date">Fecha de nacimiento</label>
+            <input type="date" id="date"><br>
+
+            <fieldset>
+                <legend>Tipo de entrada</legend>
+                <input type="radio" id="radio" name="Entrada">
+                <label for="radio">EntradaGeneral</label> <br>
+                <input type="radio" id="radio" name="Entrada">
+                <label for="radio">Estudiante</label> <br>
+                <input type="radio" id="radio" name="Entrada">
+                <label for="radio">VIP</label> <br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Talleres a los que se desea asistir</legend>
+                <input type="checkbox" name="taller">
+                <label for="radio">Maquetación avanzada con HTML</label><br>
+                <input type="checkbox" name="taller">
+                <label for="radio">Diseño responsivo con CSS</label><br>
+                <input type="checkbox" name="taller">
+                <label for="radio">JavaScript para principiantes</label><br>
+                <input type="checkbox" name="taller">
+                <label for="radio">Accesibilidad WEB</label><br>
+            </fieldset>
+
+            <select name="Ciudad/País">
+                <option value="">Selecciona un pais</option>
+                <option value="es">España</option>
+                <option value="am">America</option>
+                <option value="in">India</option>
+                <option value="as">Asia</option>
+            </select><br>
+
+            <label for="comentarios">Comentario adiccional o necesidades especiales:</label>
+            <textarea name="comentarios" id="comentarios"></textarea><br>
+            <input type="submit" value="Enviar inscripción">
+            <input type="reset" value="Limpiar formulario">
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Feria De Tecnología Web. Todos los derechos reservados.</p>
+        <a href="https://github.com/fatimajdmp-hub/feria-tecnologia-web">Repositorio del proyecto en GitHub</a>
+    </footer>
+</body>
+
+</html>
